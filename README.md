@@ -10,14 +10,11 @@ I care about readable code, good observability, and systems that are understanda
 
 > *Simplicity is genius. We'll figure it out.*
 
-<div align="center">
-  <div style="display: flex; align-items: flex-start;">
-    <img src="https://raw.githubusercontent.com/rbipin/github-stats/main/generated/overview.svg#gh-dark-mode-only"/>
-    <img src="https://raw.githubusercontent.com/rbipin/github-stats/main/generated/overview.svg#gh-light-mode-only"/>
-    <img src="https://raw.githubusercontent.com/rbipin/github-stats/main/generated/languages.svg#gh-dark-mode-only" />
-    <img src="https://raw.githubusercontent.com/rbipin/github-stats/main/generated/languages.svg#gh-light-mode-only" />
-  </div>
-</div>
+![](https://github.com/rbipin/github-stats/blob/generated/overview.svg#gh-dark-mode-only)
+![](https://github.com/rbipin/github-stats/blob/generated/overview.svg#gh-light-mode-only)
+![](https://github.com/rbipin/github-stats/blob/generated/languages.svg#gh-dark-mode-only)
+![](https://github.com/rbipin/github-stats/blob/generated/languages.svg#gh-light-mode-only)
+
 
 
 
